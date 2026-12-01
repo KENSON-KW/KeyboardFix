@@ -1,4 +1,4 @@
-# KeyboardFix by BIWEO
+# KeyboardFix
 
 Pressing a key and getting the wrong symbol? KeyboardFix shows you what Windows receives and helps you make it type what’s printed on your keyboard. It runs offline.
 
