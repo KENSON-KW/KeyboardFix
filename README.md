@@ -14,7 +14,15 @@ The installer is unsigned, so Windows may show a SmartScreen warning. If you cho
 
 The keyboard below has both scripts printed on the keys. Look for the `<` and `>` key immediately to the left of `1`.
 
-<img src="docs/images/arabic-english-keyboard.jpg" width="640" alt="Real Arabic–English keyboard with the less-than and greater-than key immediately to the left of 1.">
+<img src="docs/images/arabic-english-keyboard.jpg" width="640" alt="Close-up of the Arabic–English keyboard showing the less-than and greater-than key immediately to the left of 1.">
+
+<details>
+<summary>More photos of this keyboard</summary>
+
+<p><img src="docs/images/arabic-english-keyboard-overview.jpg" width="640" alt="Wide view of the main typing area of the Arabic–English keyboard."></p>
+<p><img src="docs/images/arabic-english-keyboard-enter.jpg" width="640" alt="Close-up of the right-hand keys, including the L-shaped New Line key."></p>
+
+</details>
 
 1. Open **Overview**. If you have more than one keyboard connected, choose yours under **Detected keyboard**.
 2. If the layout hasn’t been confirmed, click **Identify keyboard layout → Check printed keycaps**. Answer using the symbols you can see on the keys. If your keyboard matches the one above and you still need to select a layout, open **Fix Layout**, search for `Arabic 102 QWERTY`, compare the preview, and choose **Confirm printed layout**.
